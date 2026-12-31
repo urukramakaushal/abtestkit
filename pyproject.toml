@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "abtestkit"
+version = "0.1.0"
+description = "A/B test toolkit: significance test, Bayesian probability, sample size and sample-ratio-mismatch check. Standard library only."
+readme = "README.md"
+requires-python = ">=3.8"
+dependencies = []
+license = { text = "MIT" }
+
+[project.scripts]
+abtestkit = "abtestkit.cli:main"
+
+[tool.setuptools]
+packages = ["abtestkit"]
